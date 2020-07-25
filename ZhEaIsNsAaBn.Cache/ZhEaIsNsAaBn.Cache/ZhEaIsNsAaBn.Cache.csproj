@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>ZhEaIsNsAaBn.Extensions</RootNamespace>
+    <Version>2.0.0</Version>
+    <Product>ZhEaIsNsAaBn.Extensions.Cache</Product>
+    <Authors>ZhEaIsNsAaBn</Authors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ZhEaIsNsAaBn.AutoMap" Version="2.0.0" />
+    <PackageReference Include="SS.NuGet.Publish" Version="1.0.1912.22">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <PropertyGroup>
+    <NuGetPublishType>remote</NuGetPublishType>
+    <NuGetPublishLocation>https://pkgs.dev.azure.com/ZhEaIsNsAaBn/_packaging/ZhEaIsNsAaBn/nuget/v3/index.json</NuGetPublishLocation>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <Version>2.0.0</Version>
+  </PropertyGroup>
+
+</Project>
