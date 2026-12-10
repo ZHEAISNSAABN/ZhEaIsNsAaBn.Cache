@@ -1,3 +1,17 @@
+# ZhEaIsNsAaBn.Cache — archived 2020 generation
+
+This repository is preserved as public history. It is the 2020 Cache generation of the ZhEaIsNsAaBn library line: in-memory cache experiments built before Libraries.V1 and Essentials.
+
+The commits below this note are mirrored as-is from the original Azure DevOps repository, with original authors, dates, messages, and commit SHAs preserved. The code is archived with its defects included; it is not maintained and should not be used as a current caching library.
+
+Lineage: Cache (2020) → ZhEaIsNsAaBn.Extensions umbrella (2021) → Libraries.V1 (2026) → ZhEaIsNsAaBn.Essentials.
+
+Current work: [ZhEaIsNsAaBn.Essentials](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.Essentials)
+
+---
+
+## Original 2020 README
+
 # Introduction 
 TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
 
